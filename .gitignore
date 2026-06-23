@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+**/__pycache__/
+*.bak
+workers/*.bak
+input/token.txt
+input/refresh_token.txt
